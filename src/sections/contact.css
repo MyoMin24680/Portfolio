@@ -1,0 +1,8 @@
+/* font-size: clamp(3rem, calc(3vw + 1.5rem), 5rem); */
+
+/* HEADER CONTENT */
+
+.contactHeader{
+  font-size: clamp(3rem, calc(3vw + 1.5rem), 5rem);
+  /* margin: min(20vw,30px); */
+}

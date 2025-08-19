@@ -1,0 +1,240 @@
+/* font-size: clamp(3rem ,calc(3vw + 1.5rem), 5rem); */
+
+:root{
+  --litter-spacing:1.1px;
+ --line-height: 35px;
+ --word-spacing:6px;
+  --font-size:clamp(0.5rem,30vw,1.5rem);
+  --font-sec: clamp(1rem, 1vw + 0.5rem, 1.2rem);
+}
+
+section{
+  min-width: 100vw;
+ 
+box-sizing: border-box;
+}
+
+.header1{
+  font-size:clamp(3rem ,calc(3vw + 1.5rem), 5rem) ;
+  color: white;
+   margin: 0 0 0 min(10vw,20px) ;
+}
+
+/* ===========================FIRST PART========================== */
+.firstPart{
+  max-width: 100%;
+  width: 100%;
+  /* background-color: aqua; */
+  
+  color: white;
+  margin: 0 0 0 min(10vw,20px) ;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+ 
+}
+
+.firstpart-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+
+  width: 100vw;
+  
+  /* margin: min(10vw,30px); */
+  
+  /* background-color: gray; */
+  ;
+}
+
+.paragraph{
+  max-width: 60%;
+  height: 100%;
+  padding: min(3em,7%);
+  /* background-color: red; */
+  
+}
+.paragraph ul{
+  line-height: var(--line-height);
+  font-size: var(--font-sec);
+  letter-spacing: var(--litter-spacing);
+  word-spacing: 3px;
+  line-height: var(--line-height);
+  
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+
+
+
+/* EDUCATION================================= */
+
+
+.education{
+  /* background-color: aqua; */
+  
+  padding: min(3em,7%);
+  width: 30%;
+  position: relative;
+  line-height: var(--line-height);
+  
+}
+.education ul{
+  list-style: none;
+  font-size: var(--font-sec);
+
+  text-transform: capitalize;
+  font-weight: 300;
+
+  line-height: var(--line-height);
+
+}
+.education .header2{
+  font-size:  clamp(1rem ,calc(3vw + 1.5rem), 2rem);
+  text-transform: capitalize;
+
+
+}
+@media screen and (max-width: 1024px) {
+  .firstpart-content{
+    flex-direction: column;
+  }
+  .paragraph{
+    min-width: 100vw;
+    /* background-color: red; */
+
+  }
+.education{
+  width: 100%;
+}
+}
+@media screen and (min-width: 1024px) {
+  .education .header2{
+    position: absolute;
+    top: -16%;
+    left: 45px;
+  }
+}
+
+
+
+
+
+/* ----------------------SECOND PARD----------------- */
+
+.SecondPart{
+  width: 100%;
+  
+  clear: both;
+  display: flex;
+  justify-content: space-around;
+  align-items: CENTER;
+  flex-wrap: wrap;
+
+  flex-grow: 1;
+  gap: 1;
+
+
+  color: white;
+  margin-top: 40PX;
+  /* background-color: aqua; */
+}
+
+
+/* ----WORD EXPERIENCE----- */
+.wordExperience{
+  flex: 1 1 auto;
+  width: min(100vw,40%);
+  background-color: red;
+  padding: 0 clamp(20px,50vw,10px);
+
+  display: inline-flex;
+  flex-direction: column;
+
+
+}
+
+.wordEx{
+  text-transform: uppercase;
+
+  font-size: var(--font-size);
+  margin-bottom: 20px;
+}
+.workExperienceList {
+  
+  
+  list-style: none;
+  line-height: var(--line-height);
+  letter-spacing:2px;
+
+}
+
+.workExperienceList p{
+  font-weight: 500;
+  
+  
+  text-transform: uppercase;
+  font-family:0.5rem;
+
+}
+
+.workExperienceList p span{
+  font-weight: 100;
+  letter-spacing: 1px;
+  float: right;
+  /* margin-left: min(10vw,90%); */
+
+}
+
+
+
+
+/* --------SKILL------------ */
+
+.skill{
+  /* flex: 1 1 auto; */
+  /* display: flex; */
+  justify-content: flex-end;
+  align-items: flex-end;
+  
+  padding:clamp(10px,10vw,20px) ;
+  /* margin: 30px 0 0 50px; */
+  height: 100%;
+
+  
+
+}
+.personalskill{
+  margin-bottom: 40px;
+}
+ .personalHeader{
+  margin-bottom: 15px;
+}
+.softwareHeader{
+  margin: 15px 0;
+}
+.personalskill ul li,.softwareSkill ul li{
+font-weight: 400;
+line-height: var(--line-height);
+display: inline;
+text-align: center;
+gap: 1;
+padding: 10 20px 0 0px;
+margin: 20px 40px 0 0;
+}
+
+
+
+
+
+
+
+@media (min-width: 768px) and (max-width:1280){
+  .wordExperience{
+    background-color: whitesmoke;
+  }
+}
